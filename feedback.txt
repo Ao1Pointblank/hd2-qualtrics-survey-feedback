@@ -6,6 +6,9 @@ Needs stun duration, power, & radius increase, to make it more useful against su
 - Smoke Strikes:
 Change beacon color to blue instead of red, to match other non-lethal trikes like the EMS orbital.
 
+- Minefield Pods:
+Change beacon color to red instead of blue, since they are a threat to nearby divers.
+
 - Eagle 110mm Rocket Pods:
 De-prioritize targeting of scout striders, alpha commanders, and other smaller heavy enemies. 
 
@@ -18,8 +21,7 @@ I've also noticed the Arc Thrower doesn't arc as much when fired from midair/fro
 
 - FAF-14 Spear: 
 Needs about 2x lock-on distance.
-Make the missile trajectory more vertically extreme: This would make it visually match real-world javelin rockets better, which are intended to penetrate weaker top armor of tanks, and enable it to clear low obstacles near the launching position.
-A faster projectile would also be very nice. 
+Make the missile trajectory more vertical: This would make it visually match real-world javelin rockets better, which are intended to penetrate weaker top armor of tanks, and enable it to clear low obstacles near the launching position.
 
 - M-1000 Maxigun:
 Needs the dive button to interrupt shooting and immediately send the player diving. 
@@ -80,6 +82,7 @@ Helldivers walking over a thrown knife will instantly die.
 - G-31 Arc grenade:
 Need the ability to be tagged as "danger", to alert nearby Helldivers
 
+
 >ARMOR PASSIVES
 
 - Gunslinger: 
@@ -127,14 +130,13 @@ This would encourage divers who normally don't ever drive to give it a try and b
 The FRV does not seem to do any impact damage when ramming, sideswiping, or doing a donut on top of enemies. 
 I would like the offensive capabilities of a 6-ton speeding truck to be more impactful.
 
-
-- Automaton Megafactory Biome:
-The damaged gaps in the walls of Cyborg Megafactories have inexcusably awful invisible hitboxes that will catch bullets and rockets.
-
 - Tanks:
 Improve responsiveness when rotating the vehicle left/right.
 Allow for a few more degrees of main gun elevation and depression. 
 If you're going to make a casemate tank in the late 2100s, make certain it has a good transmission for quickly realigning the gun. 
+
+- Automaton Megafactory Biome:
+The damaged gaps in the walls of Cyborg Megafactories have inexcusably awful invisible hitboxes that will catch bullets and rockets.
 
 - Fire Tornados:
 Spawning seems to increase drastically when the squad is at extract waiting for the Pelican.
@@ -147,20 +149,15 @@ Almost without fail, about 7 tornados appear at this stage of the game and swarm
 Lockon weapons target bulk fabricators at an awkwardly low position on the structure, making it hard to hit them from a distance with the FAF-14 Spear. 
 
 - War Striders:
-I still hate war striders. (tanks are much more fun to fight)
-It drastically reduces the fun-factor of my loadout when I have to allocate one or two items just to account for an enemy with bad weakspots.
 Please disclose their presence via a mission modifier, like Leviathan Blockade or Gunship Patrols.
 
 - Stingrays:
-I've played dozens of games on Alaraph and Genesis prime the past couple of weeks. Illuminate Stingrays no longer perform attack runs at all. 
+Illuminate Stingrays sometimes do not perform attack runs at all. (perhaps a biome or planet specific bug?)
 
 
 >GENERAL GAME ISSUES
 
 - Campaigns:
-Campaign rewards were brought about to bring back some of the joy we all felt during storyline events like the "Super Citizen Anne's Hospital for Very Sick Children"/AT-Mines dilemma, when we willingly passed up on new content to instead get a more interesting story.
-I fear that the cycle of 3 Major Orders followed by a reward makes this into more of a chore than a story-driven experience.
-I also worry that the vast majority of players would get very salty if we were to lose a campaign reward, which might incentivize the game masters to "rig" the MOs in our favor, which will definitely cause the story to suffer.
 Not every MO needs to be tied to a campaign or a reward, and the campaign system should be reserved for plots that massively impact the overarching story of the game. 
 I feel very strongly about this after the anticlimactic ends of the Lightning Intercept and Void Piercer campaigns, which felt rushed by the 3 MO campaign cycle. 
 
