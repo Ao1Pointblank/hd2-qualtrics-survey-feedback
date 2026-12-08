@@ -164,6 +164,8 @@ I feel very strongly about this after the anticlimactic ends of the Lightning In
 - Network/De-sync Issues:
 Allies joined via the Find Match button sometimes have parts of their loadouts and boosters invisible or visually duplicated, which makes planning loadout synergy difficult. 
 
+Melee kills are not tracked
+
 - Corpses:
 Corpses of some enemies produce invisible walls upon death, which are not synced up with corpse models. 
 Hulk corpse hitboxes are usually misaligned and frequently block thrown grenades and projectiles, causing unexpected Helldiver deaths. 
