@@ -50,8 +50,7 @@ Dominator is another candidate for heavy-pen: ideally the same or similar round 
 A weaker homing bullet alt-fire (just like the Warrant pistol), would also be really useful for this unwieldy weapon.
 
 - P-92 Warrant:
-Allow firing the Warrant while flying/jetpacking, and one-handed while running. 
-Warrant pistol also incorrectly targets the gates on Defense missions.
+Allow firing the Warrant in guided mode while using the jumppack, and one-handed while running. 
 
 - Hyena:
 Needs more ignition power, to ignite enemies in a single shot like the Coyote used to.
