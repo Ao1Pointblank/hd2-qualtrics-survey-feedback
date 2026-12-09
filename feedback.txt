@@ -9,9 +9,6 @@ Change beacon color to blue instead of red, to match other non-lethal trikes lik
 - Minefield Pods:
 Change beacon color to red instead of blue, since they are a threat to nearby divers.
 
-- Eagle 110mm Rocket Pods:
-De-prioritize targeting of scout striders, alpha commanders, and other smaller heavy enemies. 
-
 
 >SUPPORT WEAPONS
 
@@ -77,7 +74,6 @@ A maximum capacity of 6 would not be unreasonable.
 
 - K-2 Throwing Knife:
 Throwing knives need better centering on the crosshair.
-Helldivers walking over a thrown knife will instantly die.
 
 - G-31 Arc grenade:
 Need the ability to be tagged as "danger", to alert nearby Helldivers
@@ -119,16 +115,12 @@ Fix Arc weapons being negated by small shrubs.
 Shrapnel plants, Smoke Shrooms, and Automaton Landmines are too frequently causing FRVs to spin out of control, flip over, or become destroyed.
 I would like to point out that even Smoke Shrooms deal explosive damage (5 Damage, Medium Penetration) to the tires of FRVs, and over time will destroy them. 
 At the very least, make them stop flipping the car so much. 
-They should only cause a car to flip when they are shot, to match behavior with Helldiver infantry. 
+They should only cause a car to flip when the plants are shot, to match behavior with Helldiver on foot.  
 
-It's fine to keep driving a niche and high-skill gameplay style for most missions, but we need more biomes that are clear and open enough for fast driving, since that is very fun. 
-This applies to colonies and megacities as well, which are overcrowded by exploding civilian vehicles. 
+We need more biomes where it is easy to go full throttle with FRVs, maybe even new mission types dedicated to fast driving. (escort VIP convoy, rush deliver a package/FRV rigged with a timed explosive?) 
 
-We need places to go full throttle with FRVs, maybe even new mission types dedicated to fast driving. (escort VIP convoy, rush deliver a package/FRV rigged with a timed explosive?) 
-This would encourage divers who normally don't ever drive to give it a try and be useful. 
-
-The FRV does not seem to do any impact damage when ramming, sideswiping, or doing a donut on top of enemies. 
-I would like the offensive capabilities of a 6-ton speeding truck to be more impactful.
+The FRV does not seem to do any impact damage when sideswiping, drifting into, or doing a donut on top of enemies. 
+I would like the offensive capabilities of a 6-ton speeding truck to be more impactful!
 
 - Tanks:
 Improve responsiveness when rotating the vehicle left/right.
@@ -138,9 +130,9 @@ If you're going to make a casemate tank in the late 2100s, make certain it has a
 - Automaton Megafactory Biome:
 The damaged gaps in the walls of Cyborg Megafactories have inexcusably awful invisible hitboxes that will catch bullets and rockets.
 
-- Fire Tornados:
+- Fire Tornadoes:
 Spawning seems to increase drastically when the squad is at extract waiting for the Pelican.
-Almost without fail, about 7 tornados appear at this stage of the game and swarm the landing zone as if they are coordinated sentient entities. 
+Almost without fail, about 7 tornadoes appear at this stage of the game and swarm the landing zone as if they are coordinated sentient entities. 
 
 
 >ENEMY UNITS & STRUCTURES
@@ -152,7 +144,7 @@ Lockon weapons target bulk fabricators at an awkwardly low position on the struc
 Please disclose their presence via a mission modifier, like Leviathan Blockade or Gunship Patrols.
 
 - Stingrays:
-Illuminate Stingrays sometimes do not perform attack runs at all. (perhaps a biome or planet specific bug?)
+Illuminate Stingrays sometimes do not perform attack runs at all. (Particularly on Genesis Prime and Alaraph: perhaps a biome or planet specific bug?)
 
 
 >GENERAL GAME ISSUES
@@ -164,14 +156,8 @@ I feel very strongly about this after the anticlimactic ends of the Lightning In
 - Network/De-sync Issues:
 Allies joined via the Find Match button sometimes have parts of their loadouts and boosters invisible or visually duplicated, which makes planning loadout synergy difficult. 
 
-Melee kills are not tracked
+Melee kills are not tracked in the after-mission report.
 
-- Corpses:
-Corpses of some enemies produce invisible walls upon death, which are not synced up with corpse models. 
-Hulk corpse hitboxes are usually misaligned and frequently block thrown grenades and projectiles, causing unexpected Helldiver deaths. 
-Impalers take this to the extreme, and leave behind a horrible invisible barrier zone that cannot be navigated, because the visible model of the corpse has seemingly detached from the collision geometry.
-When this happens, the visible part of the corpse almost never despawns, and it spasms and jiggles all over the place, which looks really weird.
-Impaler corpses can often be seen wriggling over the hills in the distance even 5-10 minutes after it was killed.
 
 - Boosters:
 Without getting into too much detail, I and most other players think the booster system needs a rework to give boosters more identity & break the boring META.
