@@ -19,6 +19,7 @@ I've also noticed the Arc Thrower doesn't arc as much when fired from midair/fro
 - FAF-14 Spear: 
 Needs about 2x lock-on distance.
 Make the missile trajectory more vertical: This would make it visually match real-world javelin rockets better, which are intended to penetrate weaker top armor of tanks, and enable it to clear low obstacles near the launching position.
+Improve the guidance/maneuverability/speed of the missile, specifically to make it more effective against Automaton Strafers.
 
 - M-1000 Maxigun:
 Needs the dive button to interrupt shooting and immediately send the player diving. 
@@ -42,8 +43,6 @@ Either buff the item and make it a stratagem we can equip in our loadouts, or ma
 
 - SG-8S Slugger:
 Slugger should be heavy pen. 
-The only other heavy-pen primary is the Eruptor, a notoriously overused gun that constantly ragdolls and kills teammates.
-We need a reliable heavy pen primary with some skill ceiling and accuracy.
 
 - JAR-5 Dominator:
 Dominator is another candidate for heavy-pen: ideally the same or similar round as used by the P/40-K Bolt Pistol (maybe without the ragdoll)
@@ -73,6 +72,7 @@ A maximum capacity of 6 would not be unreasonable.
 
 - K-2 Throwing Knife:
 Throwing knives need better centering on the crosshair.
+Helldivers walking over a thrown knife will sometimes instantly die.
 
 - G-31 Arc grenade:
 Need the ability to be tagged as "danger", to alert nearby Helldivers
@@ -89,11 +89,7 @@ A) Slower bleed out during death effect + more damage resistance during death ef
 B) Ability to sprint during death effect
 C) +2 stim capacity
 Additionally, please ensure the passive does not misfire. 
-It often kicks in at ~25% HP especially with the light armor version of this passive. 
-
-- Advanced Filtration:
-The slowing effect of toxic gas should not affect this armor.
-The Motivational Shocks booster should eliminate the slowing effect of gas for all other armor passives.
+A bug often causes it to kick in at ~25% HP, especially with the light armor version of this passive. 
 
 - Feet First:
 A) Add ~70% reduction to fall damage
